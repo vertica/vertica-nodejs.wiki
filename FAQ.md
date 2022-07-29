@@ -1,0 +1,3 @@
+Welcome to the vertica-nodejs FAQ!
+
+This page is currently still under development...
